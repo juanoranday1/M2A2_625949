@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8"> 
+    <title>Registro Torneo de Videojuegos</title>
+</head>
+<body>
+    
+    <form action="" method="post">
+        <table border="3" cellpadding="6">
+            
+            <tr>
+                <td>Nombre del jugador:</td>
+                <td><input type="text" name="nombre" 
+                           required minlength="3" maxlength="15"></td>
+            </tr>
+            
+            <tr>
+                <td>Correo:</td>
+                <td><input type="email" name="correo" required></td>
+            </tr>
+            
+            <tr>
+                <td>Edad:</td>
+                <td><input type="number" name="edad" 
+                           required min="12" max="40"></td>
+            </tr>
+            
+            <tr>
+                <td>Nickname:</td>
+                <td><input type="text" name="nickname" 
+                           pattern="[A-Za-z0-9]+" 
+                           title="Solo letras y números"></td>
+            </tr>
+            
+            <tr>
+                <td>Categoría:</td>
+                <td>
+                    <input type="radio" name="categoria" value="Principiante" required>
+                    <label for="principiante">Principiante</label>
+                    <input type="radio" name="categoria" value="Intermedio">
+                    <label for="intermedio">Intermedio</label>
+                    <input type="radio" name="categoria" value="Experto">
+                    <label for="experto">Experto</label>
+                </td>
+            </tr>
+            
+            <tr>
+                <td>Juegos favoritos:</td>
+                <td>
+                    <input type="checkbox" name="juegos" value="FIFA">
+                    <label for="fifa">fifa</label>
+                    <input type="checkbox" name="juegos" value="warzone">
+                    <label for="lol">warzone</label>
+                    <input type="checkbox" name="juegos" value="clash royale">
+                    <label for="minecraft">clash royale</label>
+                </td>
+            </tr>
+            
+            <tr>
+                <td>Fecha de inscripción:</td>
+                <td><input type="date" id="fecha" name="fecha" 
+                           min="2025-01-01" max="2025-12-31" required></td>
+            </tr>
+           
+            <tr>
+                <td colspan="2" style="text-align: center;">
+                    <input type="submit" value="Enviar">
+                    <input type="reset" value="Restablecer">
+                </td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>
